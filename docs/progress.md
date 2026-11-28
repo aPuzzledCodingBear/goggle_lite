@@ -1,6 +1,14 @@
-# Progress · 2026-11-28
+# Progress · 2026-11-29
 
 ## English
+
+### 2026-11-29 · USB-triggered CarPlay startup
+
+- The CPC200-CCPA now activates FastCarPlay through udev and systemd. The dual-axis keyboard is ready before video starts. Unplugging leaves the app waiting. It reopened the reinserted box under the same process and service invocation. [Setup and rollback](../host/README.md#start-on-usb-insertion)
+- Two successful hot-plug runs started FastCarPlay 0.78 s and 1.01 s after the udev event. In the timed retry, the iPhone handshake arrived after 11.48 s. One other insertion started the service, then the box disappeared at the USB layer. Physically reconnecting the box recovered it.
+- A cold boot with the box attached reached the iPhone handshake 46.12 s after kernel boot. A separate cold boot without the box kept the video and GPIO services inactive. The user confirmed live CarPlay and both encoders, select and back in the cold-boot trials. The screen ran at 1024×768 at 60 Hz after cold boot.
+- Removing autostart kept both services off after a reinsert. Manual video and dual-axis controls worked again. Reinstalling autostart and inserting the box with the original settings restored live CarPlay. The first displayed frame was not timed.
+- The user accepted the normal controls after trying rapid turns, opening apps and returning. The isolated left-page trial reached Messages from Calendar, with the intermediate focus moves visible. The bench retains its normal navigation.
 
 ### 2026-11-28 · Small HDMI display and CarPlay focus
 
@@ -48,6 +56,14 @@ The Zero 2 W receives wireless CarPlay from an iPhone through a CPC200-CCPA and 
 The original image passed exact-length readback on the Mac. Earlier first-boot MMC errors were followed by a mismatch between the card's disk identifier and its boot and mount configuration. Restoring the expected identifier enabled boot on the 16 GB card. The earlier intermittent I/O faults were not isolated. Card health, cold starts and sustained reliability are still open.
 
 ## 中文
+
+### 2026-11-29 · 插入 CarPlay 盒子后自动启动
+
+- CPC200-CCPA 插入后由 udev 触发 systemd 启动 FastCarPlay，双轴虚拟键盘先就绪。拔出时程序留在等待画面，重插后由同一进程重新打开盒子。[安装与回退](../host/README.md#插入-carplay-盒子后自动启动)
+- 两轮成功插入从 udev 事件到服务启动分别用时 0.78 秒和 1.01 秒。计时复测在插入后 11.48 秒收到 iPhone 握手。另有一次服务已启动，盒子却从 USB 枚举中消失，物理重插后恢复。
+- 带盒冷启动在内核启动后 46.12 秒收到 iPhone 握手。空盒冷启动时视频和 GPIO 服务保持停止。用户确认两轮冷启动试验中的实时画面、双轴、确认和返回正常。冷启动后小屏实际输出为 1024×768@60。
+- 移除自启后，实际复插期间两项服务都保持停止，随后原手动入口恢复画面与双轴操作。重装后用原配置再插一次，CarPlay 自动恢复。画面首帧未单独计时。
+- 用户实测连续快转、进入应用和返回后接受现有操作。隔离左翻页试验从 Calendar 到达 Messages，中间的焦点移动可见。台架继续使用常规导航。
 
 ### 2026-11-28 · 小 HDMI 屏与 CarPlay 焦点
 

@@ -1,0 +1,1 @@
+SUBSYSTEM=="misc", KERNEL=="uinput", OWNER="root", GROUP="goggle-uinput", MODE="0660"

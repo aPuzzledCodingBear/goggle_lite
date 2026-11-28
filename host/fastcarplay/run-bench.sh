@@ -18,6 +18,25 @@ current=$(lsusb -d 1314:1521) || die "Connect the 1314:1521 CarPlay box to USB O
 [[ $(grep -c '^Bus ' <<< "$current") == 1 ]] || die "Expected exactly one matching CarPlay box."
 id -Gn | tr ' ' '\n' | grep -qx plugdev || die "The bench account needs membership in plugdev."
 
+migration_lock=/run/goggle-carplay-autostart.lock
+if [[ -f "$migration_lock" ]]; then
+    exec 8<"$migration_lock"
+    flock -s 8
+fi
+
+fragment=$(systemctl show "$unit" -p FragmentPath --value)
+if [[ "$fragment" == "/etc/systemd/system/$unit" ]]; then
+    [[ ! -L "$fragment" && $(stat -c %u -- "$fragment") == 0 ]] &&
+        grep -Fxq '# Managed by Goggle Lite CarPlay USB autostart' "$fragment" ||
+        die "Conflicting installed service: $unit"
+    [[ $(systemctl show "$unit" -p WorkingDirectory --value) == "$project" &&
+        $(systemctl show "$unit" -p User --value) == "$(id -un)" ]] ||
+        die "The installed service uses a different account or checkout."
+    sudo systemctl start "$unit"
+    systemctl is-active "$unit"
+    exit
+fi
+
 if [[ -e "$rule" || -L "$rule" ]]; then
     [[ ! -L "$rule" ]] && cmp -s "$here/70-goggle-ccpa.rules" "$rule" || die "Existing USB rule differs: $rule"
 else

@@ -14,7 +14,7 @@ journalctl -u goggle-fastcarplay-bench.service -f
 
 Both scripts default to `$HOME/FastCarPlay` and accept a checkout directory as their only argument. The installer updates APT indexes, installs build/runtime dependencies, fetches the pinned upstream revision, checks and applies the compatibility patch, and builds the release with one job. It preserves the existing `conf/settings.txt`. A checkout at another revision or with unexpected tracked edits is rejected. Resolve those edits separately or use a fresh directory.
 
-Connect the box to the Pi data port via USB OTG. The bench launcher installs the [scoped udev rule](fastcarplay/70-goggle-ccpa.rules) and sets the [decimal USB identifiers](fastcarplay/ccpa-1314-1521.conf) when no active USB IDs are set. It backs up the configuration before this change. Resolve conflicting IDs or an existing different rule before retrying. The program runs as the invoking regular user in a transient service. Stop it with `sudo systemctl stop goggle-fastcarplay-bench.service`. The video path uses SDL KMSDRM; iPhone pairing is performed locally with Bluetooth and Wi-Fi enabled. There is no boot-time activation.
+Connect the box to the Pi data port via USB OTG. The bench launcher installs the [scoped udev rule](fastcarplay/70-goggle-ccpa.rules) and sets the [decimal USB identifiers](fastcarplay/ccpa-1314-1521.conf) when no active USB IDs are set. It backs up the configuration before this change. Resolve conflicting IDs or an existing different rule before retrying. The program runs as the invoking regular user in a transient service. Stop it with `sudo systemctl stop goggle-fastcarplay-bench.service`. The video path uses SDL KMSDRM; iPhone pairing is performed locally with Bluetooth and Wi-Fi enabled. This manual launcher starts a temporary service.
 
 ### Source and test scope
 
@@ -22,11 +22,40 @@ The [compatibility patch](fastcarplay/ccpa-usb-configuration.patch) modifies [Fa
 
 The underlying patched build and bench configuration ran on the Pi. The public install entry point was checked on an isolated pinned-source fixture; fresh installation with these wrappers on another physical Pi remains unverified. See [observations and timing](../docs/progress.md) and the [upstream Pi guide](https://github.com/niellun/FastCarPlay/wiki/Raspbery-Pi-Setup).
 
-### Next input check
+### EC11 and back button
 
-Use the working HDMI chain before connecting the optics. The pinned receiver has a `key-pipe-path` FIFO that consumes one byte per SDL key event. Use a dedicated FIFO path inside a directory owned by the bench account with mode `0700`; the receiver unlinks and recreates the path. Native SDL arrow codes do not fit in one byte. Test the documented single-byte left/right aliases or explicit ASCII mappings, confirm Enter including release handling, and verify Backspace on screen. The software input path has not been tested on this bench.
+Wire the [bench-tested controls](../hardware/wiring.md) with the Pi powered off. The bridge requires `python3-libgpiod` and `python3-evdev` from Bookworm, an account in the existing `gpio` and `input` groups, and sudo for setup. Start the bridge before FastCarPlay to make the virtual input device available when SDL starts.
 
-Then breadboard the EC11 and back button using the [GPIO wiring](../hardware/wiring.md). Verify direction, fast reversals, debounce, repeated presses and response using the [acceptance plan](../tests/test_plan.md). Keep the local display blanking control separate from CarPlay commands. OL23 HDMI timing, independent power blanking and audio routing are later validation items.
+```sh
+sudo apt-get install python3-libgpiod python3-evdev
+bash host/fastcarplay/run-gpio.sh start
+bash host/fastcarplay/run-bench.sh
+```
+
+The opt-in bridge registers **Goggle Lite GPIO controls** via Linux `uinput`. Turning clockwise emits Right, turning counterclockwise emits Left, pressing the encoder emits Enter, and the independent back button emits Backspace. The bridge runs as the bench user with a service-specific device group. Its setup grants `/dev/uinput` access through a dedicated rule. This manual launcher starts a temporary service.
+
+For the second EC11 prototype, follow the [Y-axis wiring](../hardware/wiring.md) and run `GOGGLE_GPIO_Y=1 bash host/fastcarplay/run-gpio.sh start`. If the bridge is already active, use `restart` to change the axis setting. Clockwise on the second encoder emits Down, counterclockwise emits Up, and its push switch is left open.
+
+From the CarPlay app grid, try one detent in each direction, press the encoder, then press Back. The focus should move right then left, open the selected app, and return one level. Use the [acceptance plan](../tests/test_plan.md) for fast reversal, 100 consecutive button presses and displayed response time. For diagnostic events, start or restart the bridge with `GOGGLE_GPIO_TRACE=1` and read `journalctl -u goggle-fastcarplay-gpio.service`. Run `python3 tests/test_gpio_uinput.py` to exercise the decoder with simulated input.
+
+Use `bash host/fastcarplay/run-gpio.sh restart` to replace the virtual device. Use `stop` to release the GPIO lines and remove the virtual device while keeping the setup available, or `disable` to roll back the device permission and module setup it created. FastCarPlay can still run with its regular bench launcher.
+
+### Start on USB insertion
+
+On an existing dual-axis bench, run the manual GPIO and FastCarPlay launchers once to set up the USB and input permissions. Then unplug the CPC200-CCPA and install the USB rule and systemd units.
+
+```sh
+sudo python3 host/fastcarplay/install-autostart.py install "$(id -un)" "$HOME/FastCarPlay"
+```
+
+Plug the box into the Pi data port. The rule starts the normal FastCarPlay service for USB ID `1314:1521`. The two-axis virtual keyboard becomes ready before FastCarPlay starts. With the box present at boot, the USB device event starts the same service. Unplugging leaves FastCarPlay waiting. Reinserting the box lets the same process reopen it. The manual launchers use the same units while autostart is installed.
+
+```sh
+journalctl -b -u goggle-fastcarplay-bench.service -u goggle-fastcarplay-gpio.service
+sudo python3 host/fastcarplay/install-autostart.py remove
+```
+
+After removal, plug the box back in and use `GOGGLE_GPIO_Y=1 bash host/fastcarplay/run-gpio.sh start` followed by `bash host/fastcarplay/run-bench.sh` to start manually. Removal keeps the existing scoped USB and GPIO permissions. If installation is interrupted, run the same install command again with the box unplugged or remove the partly installed configuration.
 
 ## 中文 · Zero 2 W FastCarPlay 台架
 
@@ -50,8 +79,37 @@ journalctl -u goggle-fastcarplay-bench.service -f
 
 打过补丁的程序和台架配置已在 Pi 上运行。公开安装入口已用固定版本的隔离源码检查，在另一台实物 Pi 上从头运行公开脚本仍待验证。[实测与计时](../docs/progress.md) · [上游 Pi 指南](https://github.com/niellun/FastCarPlay/wiki/Raspbery-Pi-Setup)
 
-### 下一步验证输入
+### EC11 与实体返回键
 
-先用当前普通 HDMI 链路。固定版本的 `key-pipe-path` 读取 FIFO 中的单字节，并转换为 SDL 按键。接收器会删除并重建这个路径，使用由台架账号拥有、权限为 `0700` 的目录和专用 FIFO 文件名。SDL 方向键码超过一个字节。先验证已记录的单字节左右别名或显式设置的 ASCII 映射，再确认 Enter 的按下与释放以及 Backspace 都在屏幕上正确响应。台架尚未实测这一软件输入路径。
+Pi 断电后，按[已实测接线](../hardware/wiring.md)连接 EC11 模块和独立返回键。需要 Bookworm 的 `python3-libgpiod` 与 `python3-evdev`，台架账号需要已有的 `gpio`、`input` 组和用于配置的 sudo 权限。先启动桥接，使 FastCarPlay 的 SDL 在启动时就能发现虚拟输入设备。
 
-软件验证通过后，按照[ GPIO 接线](../hardware/wiring.md)在面包板上接 EC11 和返回键，按[验收计划](../tests/test_plan.md)测试方向、快速反转、消抖、连续按压和响应。黑屏键独立控制显示。OL23 的 HDMI 时序，独立电源黑屏和音频路径后续验证。
+```sh
+sudo apt-get install python3-libgpiod python3-evdev
+bash host/fastcarplay/run-gpio.sh start
+bash host/fastcarplay/run-bench.sh
+```
+
+桥接通过 Linux `uinput` 注册 **Goggle Lite GPIO controls**。顺时针旋转发出右键，逆时针发出左键，按下旋钮发出 Enter，独立返回键发出 Backspace。桥接以普通台架账号运行，通过专用设备规则和仅该服务获得的设备组访问 `/dev/uinput`。手动入口会启动临时服务。
+
+第二只 EC11 按 [Y 轴接线](../hardware/wiring.md)连接，再用 `GOGGLE_GPIO_Y=1 bash host/fastcarplay/run-gpio.sh start` 启用。若桥接已运行，用 `restart` 切换。第二只旋钮顺转向下、逆转向上，按压开关悬空。
+
+在 CarPlay 应用图标页先顺转一格，再逆转一格，然后按旋钮、按独立返回键。焦点应依次向右、向左，再打开选中应用、返回上一层。按[验收计划](../tests/test_plan.md)验证快速反转、连续 100 次按压和画面响应时间。启动或重启前加 `GOGGLE_GPIO_TRACE=1` 可记录诊断事件，用 `journalctl -u goggle-fastcarplay-gpio.service` 查看。运行 `python3 tests/test_gpio_uinput.py` 可用模拟输入验证解码。
+
+运行 `bash host/fastcarplay/run-gpio.sh restart` 可重新创建虚拟设备。用 `stop` 可释放 GPIO 并删除虚拟设备，方便下次启动。用 `disable` 可回退本次设置的设备权限及内核模块。普通 FastCarPlay 仍可通过原台架启动脚本运行。
+
+### 插入 CarPlay 盒子后自动启动
+
+已有双轴台架先用手动入口各启动一次 GPIO 和 FastCarPlay，完成 USB 和输入权限配置。拔下 CPC200-CCPA 后安装 USB 规则和 systemd 单元。
+
+```sh
+sudo python3 host/fastcarplay/install-autostart.py install "$(id -un)" "$HOME/FastCarPlay"
+```
+
+把盒子插到 Pi 的 USB 数据口。匹配到 `1314:1521` 时启动常规 FastCarPlay，双轴虚拟键盘先就绪。带盒开机时由同一个 USB 设备事件触发。拔下盒子后 FastCarPlay 保持等待，重插后由同一进程重新打开盒子。安装期间手动入口使用同一组服务。
+
+```sh
+journalctl -b -u goggle-fastcarplay-bench.service -u goggle-fastcarplay-gpio.service
+sudo python3 host/fastcarplay/install-autostart.py remove
+```
+
+移除后，用 `GOGGLE_GPIO_Y=1 bash host/fastcarplay/run-gpio.sh start` 和 `bash host/fastcarplay/run-bench.sh` 依次手动启动。移除会保留既有 USB 和 GPIO 权限。安装中断时，保持盒子拔出后重试同一个安装命令，也可以移除尚未装完的配置。
