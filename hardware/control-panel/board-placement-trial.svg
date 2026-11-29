@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="210mm" height="297mm" viewBox="0 0 210 297">
+  <title>Goggle Lite two-board placement trial</title>
+  <style>
+    text { font-size: 3.2px; font-family: Helvetica, Arial, sans-serif; fill: #19313d; }
+    .title { font-size: 5.1px; font-weight: 700; }
+    .head { font-size: 3.8px; font-weight: 700; }
+    .outline { fill: none; stroke: #19313d; stroke-width: .22; }
+    .draft { fill: #edf8f7; stroke: #226c70; stroke-width: .25; stroke-dasharray: 1.1 .7; }
+    .contacts { fill: none; stroke: #915227; stroke-width: .3; }
+  </style>
+  <rect width="210" height="297" fill="white"/>
+  <text class="title" x="14" y="15">Goggle Lite / PCB placement trial</text>
+  <text x="14" y="23">Print on A4 at 100%. Both rulers must measure 99.5–100.5 mm.</text>
+  <text x="14" y="29">Use loose parts and paper or 1.6 mm card to check positions and access.</text>
+
+  <g id="panel">
+    <text class="head" x="14" y="45">Control panel / projection from the knob side</text>
+    <rect class="outline" x="14" y="51" width="94" height="44"/>
+    <rect class="draft" x="21" y="60" width="24" height="26"/>
+    <rect class="draft" x="54" y="60" width="24" height="26"/>
+    <rect class="draft" x="43" y="52" width="20" height="7"/>
+    <text x="53" y="56.7" text-anchor="middle">J1 trial</text>
+    <g class="outline">
+      <path id="panel-x" d="M30 73H36 M33 70V76"/>
+      <path id="panel-y" d="M63 73H69 M66 70V76"/>
+      <path id="panel-back" d="M92 73H98 M95 70V76"/>
+    </g>
+    <path class="contacts" d="M25 86H41 M58 86H74 M33 87V92 M66 87V92"/>
+    <text x="33" y="81" text-anchor="middle">X module</text>
+    <text x="66" y="81" text-anchor="middle">Y module</text>
+    <text x="95" y="81" text-anchor="middle">Back</text>
+    <text x="115" y="54">Align both shafts and the Back cap.</text>
+    <text x="115" y="61">Teal boxes show trial positions.</text>
+    <text x="115" y="68">Orange marks point toward the</text>
+    <text x="115" y="73">straight-in path of the side pins.</text>
+    <text x="115" y="81">Try both sockets on the actual pins.</text>
+    <text x="115" y="88">Trace the board and socket bodies.</text>
+    <text x="14" y="103">The 94 × 44 mm outer line is the trial panel face.</text>
+    <text x="14" y="109">Place J1 after checking cable pose, lock access and the two module supports.</text>
+  </g>
+
+  <g id="pi">
+    <text class="head" x="14" y="130">Pi adapter / view from above the adapter</text>
+    <rect class="outline" x="14" y="137" width="56" height="18"/>
+    <rect class="draft" x="16.6" y="138.23" width="50.8" height="5"/>
+    <circle cx="17.87" cy="142" r=".55" fill="#915227"/>
+    <rect class="draft" x="20.5" y="145.25" width="18" height="7"/>
+    <text x="29.5" y="150.1" text-anchor="middle">J1 trial</text>
+    <text x="42" y="141.5" text-anchor="middle">J2 / 40-pin female on underside</text>
+    <text x="18" y="163">Pin 1 orientation must match Pi pin 1.</text>
+    <text x="80" y="139">Check the 56 × 18 mm outline on paper.</text>
+    <text x="80" y="146">Place the actual socket over both rows.</text>
+    <text x="80" y="153">Set the keyed guide before adding holes.</text>
+    <text x="80" y="160">Verify USB/HDMI plugs and cable access.</text>
+  </g>
+
+  <g id="calibration">
+    <path class="outline" d="M14 214 v-4 m0 2 h100 m0 2 v-4"/>
+    <text x="64" y="219.5" text-anchor="middle">100 mm horizontal</text>
+    <path class="outline" d="M194 43 h4 m-2 0 v100 m-2 0 h4"/>
+    <text x="202" y="93" text-anchor="middle" transform="rotate(-90 202 93)">100 mm vertical</text>
+  </g>
+  <text x="14" y="237">Placement only. Final footprints and mounting holes depend on the fit trial.</text>
+</svg>

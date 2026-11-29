@@ -14,7 +14,7 @@ For sustained wear, minimize the complete head-borne assembly, not only the opti
 
 ### Power and CarPlay control box
 
-Use a finished external USB power bank as the 5 V source. The box exposes a power input and HDMI output. The iPhone connects wirelessly to the CPC200-CCPA, which sits inside the box and connects to the Pi Zero 2 W over USB OTG. Keep the USB data port and 5 V power input clearly distinct during assembly. Use the existing verified HDMI cable for the first enclosure fit. The two encoders and Back button form a removable control panel. Vehicle electrical integration is outside the project scope.
+Use a finished external USB power bank as the 5 V source. The box houses the Pi Zero 2 W and two control PCBs, with external access to PWR IN, OTG DATA, and Mini HDMI. The CPC200-CCPA retains its own enclosure outside the box and connects to OTG DATA via the existing USB-A female OTG lead. The iPhone connects wirelessly to the CCPA. Use the existing verified HDMI cable for the first enclosure fit. The two encoders and Back button form a removable control panel. Vehicle electrical integration is outside the project scope.
 
 ### OL23 clip-on prototype
 
@@ -42,7 +42,9 @@ The optical assembly must not contact the eye during slipping or impact. Reversi
 
 ### 供电与 CarPlay 控制盒
 
-成品充电宝在盒外提供 5 V，盒体对外留电源输入和 HDMI 输出。iPhone 无线连接盒内的 CPC200-CCPA，CCPA 经 USB OTG 接 Pi Zero 2 W 的数据口，充电宝接 Pi 的 `PWR IN` 口。首版用现有已验证的 HDMI 线试装。两个旋钮和独立返回键组成可拆控制面板。项目供电范围固定为充电宝。
+盒内放 Pi Zero 2 W 和两块控制 PCB，盒外可插拔 `PWR IN`、`OTG DATA` 和 Mini HDMI。CPC200-CCPA 保留原壳放在盒外，经现有 USB-A 母口 OTG 线接 Pi 数据口。iPhone 无线连接 CCPA，外置成品充电宝接 Pi 的 `PWR IN`。首版用现有已验证的 HDMI 线试装。两个旋钮和独立返回键组成可拆控制面板。
+
+[A4 实物试摆图](hardware-fit-trial.svg) 上有 94 × 44 mm 面板与控件中心、Pi Zero 2 W 裸板外形及固定孔中心、帽沿测量示意。以 100% 打印，分别量两根 100 mm 刻线，均在 99.5–100.5 mm 再开始试摆。按图对准 Pi 板，插上实际线缆，标记 HDMI、OTG 和供电插头及自然线弯。面板线框和孔中心用于对位。板框、开孔和壳体深度需用实际部件试配后定稿。[Pi Zero 2 W 原厂机械图](https://pip-assets.raspberrypi.com/categories/584-raspberry-pi-zero-2-w/documents/RP-008358-DS-1-raspberry-pi-zero-2-w-mechanical-drawing.pdf)
 
 ### OL23 眼镜夹式原型
 

@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="920" viewBox="0 0 1400 920">
+  <title>Goggle Lite 控制盒装配效果示意</title>
+  <defs>
+    <linearGradient id="lid" x2="0" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#586878"/><stop offset="1" stop-color="#344353"/>
+    </linearGradient>
+    <linearGradient id="pcb" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#44916d"/><stop offset="1" stop-color="#256049"/>
+    </linearGradient>
+    <linearGradient id="case" x2="0" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#e4edf3"/><stop offset="1" stop-color="#b8c8d5"/>
+    </linearGradient>
+  </defs>
+  <style>
+    text { font-family: "PingFang SC", Helvetica, sans-serif; fill: #243341; font-size: 22px; }
+    .title { font-size: 46px; font-weight: 700; }
+    .heading { font-size: 26px; font-weight: 700; }
+    .body { font-size: 21px; fill: #435565; }
+    .tiny { font-size: 16px; fill: #435565; }
+    .light { fill: #f8fcff; font-weight: 700; font-size: 20px; }
+    .leader { fill: none; stroke: #7b8e9c; stroke-width: 2; }
+    .guide { fill: none; stroke: #bdc9d0; stroke-width: 2; stroke-dasharray: 6 6; }
+    .shape { stroke: #637886; stroke-width: 1.5; stroke-linejoin: round; }
+    .pin { fill: none; stroke: #f0c56d; stroke-width: 3; }
+  </style>
+  <rect width="1400" height="920" fill="#f8fafb"/>
+  <text class="title" x="56" y="78">Goggle Lite 控制盒</text>
+  <text class="body" x="58" y="119">联合 P3 · 爆炸装配示意</text>
+  <path d="M58 144H1341" stroke="#d9e3ea" stroke-width="2"/>
+
+
+  <!-- Concept silhouette after the layers are assembled. -->
+  <text class="tiny" x="1060" y="188">合盖外观示意</text>
+  <path d="M1059 235H1230L1307 278H1136Z" fill="url(#lid)" stroke="#263440" stroke-width="2"/>
+  <path d="M1059 235L1136 278V319L1059 276Z" fill="#74899b" stroke="#506473" stroke-width="2"/>
+  <path d="M1136 278H1307V319H1136Z" fill="#a3b4c2" stroke="#506473" stroke-width="2"/>
+  <path d="M1089 233v10c0 11 38 11 38 0v-10z M1154 233v10c0 11 38 11 38 0v-10z" fill="#263645"/>
+  <ellipse cx="1108" cy="233" rx="19" ry="8" fill="#758a9c" stroke="#21313f"/>
+  <ellipse cx="1173" cy="233" rx="19" ry="8" fill="#758a9c" stroke="#21313f"/>
+  <ellipse cx="1230" cy="251" rx="12" ry="6" fill="#a5b4c1" stroke="#263645"/>
+  <path d="M1199 299h19m12 0h14m12 0h18" stroke="#354657" stroke-width="5" stroke-linecap="round"/>
+
+  <!-- Removable lid and knobs. -->
+  <path class="guide" d="M342 209V364 M464 276V433 M847 209V364 M971 277V433"/>
+  <path d="M342 205H846L971 274H465Z" fill="url(#lid)" stroke="#263440" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M342 205L465 274V294L342 225Z" fill="#344250" stroke="#263440" stroke-width="2"/>
+  <path d="M465 274H971V294H465Z" fill="#243443" stroke="#263440" stroke-width="2"/>
+  <g stroke="#14212d" stroke-width="2">
+    <path d="M412 217v20c0 24 82 24 82 0v-20z" fill="#263645"/>
+    <ellipse cx="453" cy="216" rx="41" ry="17" fill="#5b6d7e"/>
+    <path d="M590 217v20c0 24 82 24 82 0v-20z" fill="#263645"/>
+    <ellipse cx="631" cy="216" rx="41" ry="17" fill="#5b6d7e"/>
+    <path d="M793 235v10c0 16 54 16 54 0v-10z" fill="#273d4c"/>
+    <ellipse cx="820" cy="234" rx="27" ry="12" fill="#8495a2"/>
+  </g>
+  <path d="M453 206h16 M631 206h16" stroke="#e7eef5" stroke-width="3" stroke-linecap="round"/>
+  <text class="light" style="fill:#f8fcff" x="468" y="265">X</text>
+  <text class="light" style="fill:#f8fcff" x="647" y="265">Y</text>
+  <text class="light" style="fill:#f8fcff" x="809" y="267">返回</text>
+  <path class="leader" d="M278 221H314L350 244"/>
+  <text class="heading" x="56" y="216">可拆操作面板</text>
+  <text class="body" x="56" y="251">两只旋钮和返回键</text>
+  <text class="tiny" x="56" y="278">面板试摆基准 94 × 44 mm</text>
+
+  <!-- The two encoder modules travel with the lid and panel PCB. -->
+  <path class="guide" d="M453 253V321 M631 253V321 M820 257V359"/>
+  <path d="M394 329h72l40 22h-72z" fill="url(#pcb)" class="shape"/>
+  <path d="M573 329h72l40 22h-72z" fill="url(#pcb)" class="shape"/>
+  <path d="M431 332h25v-15h-25z M610 332h25v-15h-25z" fill="#95a6ab" stroke="#516773" stroke-width="1.5"/>
+  <path d="M443 319v-19 M622 319v-19" stroke="#747c80" stroke-width="8"/>
+  <text class="tiny" x="719" y="329">EC11 编码器</text>
+  <path class="leader" d="M707 324h-39l-22 13"/>
+
+  <!-- Panel board. -->
+  <path d="M347 364H851L977 433H471Z" fill="url(#pcb)" stroke="#204d3d" stroke-width="2"/>
+  <path d="M471 433H977V442H471Z" fill="#203e34" stroke="#204d3d" stroke-width="2"/>
+  <path d="M347 364L471 433V442L347 373Z" fill="#326452" stroke="#204d3d" stroke-width="2"/>
+  <path d="M448 409h73l-13-8h-73z M624 409h73l-13-8h-73z" fill="#172b2d"/>
+  <path class="pin" d="M452 408h5m4 0h5m4 0h5m4 0h5m4 0h5m4 0h5 M628 408h5m4 0h5m4 0h5m4 0h5m4 0h5m4 0h5"/>
+  <path d="M538 375h95l16 10h-95z" fill="#e8e7d9" stroke="#c5c1ad" stroke-width="1.5"/>
+  <path d="M554 385h95v12h-95z" fill="#c9c7b2"/>
+  <path class="leader" d="M988 396h57"/>
+  <text class="heading" x="1060" y="401">控制面板板</text>
+  <text class="body" x="1060" y="436">汇集旋钮和返回键</text>
+  <text class="tiny" x="1060" y="466">随面板一起拆下</text>
+
+  <!-- Lower case, Pi and passive adapter. -->
+  <path d="M338 559H831L999 646H507Z" fill="url(#case)" class="shape"/>
+  <path d="M507 646H999V707H507Z" fill="#a9bac8" class="shape"/>
+  <path d="M338 559L507 646V707L338 620Z" fill="#becad2" class="shape"/>
+  <path d="M397 566H811L929 630H514Z" fill="#9cafbe" stroke="#778b99" stroke-width="1.5"/>
+  <path d="M490 559H797L881 604H574Z" fill="url(#pcb)" stroke="#255441" stroke-width="2"/>
+  <path d="M574 604H881V612H574Z" fill="#255441"/>
+  <path d="M651 574h44l25 14h-44z" fill="#1f3438" stroke="#1a3031" stroke-width="2"/>
+  <path d="M580 602h47v11h-47z M703 602h37v11h-37z M785 602h37v11h-37z" fill="#b1c4cd" stroke="#66828c"/>
+  <path class="guide" d="M508 525V564 M807 525V565 M566 539V578"/>
+  <path d="M502 512H768L821 540H556Z" fill="url(#pcb)" stroke="#225743" stroke-width="2"/>
+  <path d="M556 540H821V546H556Z" fill="#1e4537"/>
+  <path d="M564 534H792V544H564Z" fill="#172b32"/>
+  <path d="M533 517H594L606 524H545Z" fill="#e8e7d9" stroke="#c5c1ad"/>
+  <path d="M545 524H606V534H545Z" fill="#c9c7b2"/>
+  <path class="leader" d="M269 518H388L509 520"/>
+  <text class="heading" x="55" y="511">Pi 转接板</text>
+  <text class="body" x="55" y="549">40 针母座插在 Pi 上</text>
+  <text class="tiny" x="55" y="580">只有转接和线束连接</text>
+  <path class="leader" d="M285 626H396L583 605"/>
+  <text class="heading" x="55" y="635">Pi Zero 2 W</text>
+
+  <!-- The keyed harness is the only panel-to-Pi cable. -->
+  <path d="M603 398C470 455 393 472 419 498C446 525 491 529 548 528" fill="none" stroke="#fbfaf7" stroke-width="13"/>
+  <path d="M603 398C470 455 393 472 419 498C446 525 491 529 548 528" fill="none" stroke="#bf7641" stroke-width="6" stroke-linecap="round"/>
+  <text x="532" y="483" fill="#80451e" font-weight="700">8 芯带锁扣线束</text>
+
+  <!-- The external CCPA stays in its own case. -->
+  <path d="M767 679h47v11h-47z" fill="#354656" stroke="#71889a"/>
+  <path d="M690 679h43v11h-43z M849 679h51v11h-51z" fill="#354656" stroke="#71889a"/>
+  <path d="M807 683C928 684 977 682 1040 642H1119" fill="none" stroke="#35495d" stroke-width="6" stroke-linecap="round"/>
+  <rect x="1111" y="607" width="209" height="63" rx="14" fill="#354657" stroke="#283a49" stroke-width="2"/>
+  <text class="light" style="fill:#f8fcff" x="1134" y="646">CCPA · 盒外</text>
+  <text class="tiny" x="1108" y="704">原壳，经 OTG DATA 接 Pi</text>
+
+  <path d="M58 765H1341" stroke="#d9e3ea" stroke-width="2"/>
+  <text class="body" x="57" y="810">对外接口：OTG DATA → CCPA　　PWR IN → 充电宝　　Mini HDMI → 显示</text>
+  <text class="tiny" x="57" y="858">外壳和端口位置为示意。最终板框、固定孔及插头空间以实物试装为准。</text>
+</svg>

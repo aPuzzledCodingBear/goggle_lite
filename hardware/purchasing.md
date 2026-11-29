@@ -24,11 +24,9 @@ Four accessory links have explicit public-source URLs (B05/B07/B09/B11), but the
 | B14 | Insulation and heat-shrink | 1 set / 1套 | Not found | [Search](https://s.taobao.com/search?q=%E7%83%AD%E7%BC%A9%E7%AE%A1%20%E7%BB%9D%E7%BC%98%E7%89%87%20%E7%94%B5%E5%AD%90) | Search only |
 | B15 | 60–80cm flexible HDMI | 1 | Not found | [Search](https://s.taobao.com/search?q=FPV%20HDMI%20%E6%9F%94%E6%80%A7%20%E5%90%8C%E8%BD%B4%2080cm) | Deferred; connectors unconfirmed |
 | B16 | Hollow lanyard and breakaway | 1 set / 1套 | Not found | [Search](https://s.taobao.com/search?q=%E4%B8%AD%E7%A9%BA%20%E7%BC%96%E7%BB%87%20%E6%8C%82%E7%BB%B3%20%E5%AE%89%E5%85%A8%20%E8%84%B1%E7%A6%BB%E6%89%A3) | Deferred; cable release must be tested |
-| B17 | Protected 3000mAh battery | 1 | Not found | [Search](https://s.taobao.com/search?q=3000mAh%20%E8%81%9A%E5%90%88%E7%89%A9%20%E9%94%82%E7%94%B5%E6%B1%A0%20%E4%BF%9D%E6%8A%A4%E6%9D%BF) | Optional/deferred; current and size unmeasured |
-| B18 | USB-C charger and regulated 5V board | 1 | Not found | [Search](https://s.taobao.com/search?q=USB%20C%20%E9%94%82%E7%94%B5%E6%B1%A0%20%E5%85%85%E7%94%B5%20%E5%8D%87%E5%8E%8B%205V%20%E7%94%B5%E6%BA%90%E7%AE%A1%E7%90%86) | Optional/deferred; choose after measurements |
 | B19 | 5V high-side load switch | 1 | Not found | [Search](https://s.taobao.com/search?q=5V%20%E9%AB%98%E8%BE%B9%20%E8%B4%9F%E8%BD%BD%E5%BC%80%E5%85%B3%203.3V%20%E4%BD%BF%E8%83%BD%20%E6%A8%A1%E5%9D%97) | Deferred; verify logic and backfeed |
 
-Batch 2 starts at B15. A detachable external power bank is sufficient for the architecture validation; B17/B18 are optional refinements. Do not order HDMI connectors until both ends are confirmed, or substitute ordinary wired-to-wireless CarPlay adapters for CCPA.
+Batch 2 starts at B15. B17/B18 are removed, with IDs retained as gaps for traceability. Use a finished USB 5V power bank; check and obtain suitable USB power cables if missing. Their prices are not included in the remaining-parts estimate. Do not order HDMI connectors until both ends are confirmed, or substitute ordinary wired-to-wireless CarPlay adapters for CCPA.
 
 ---
 
@@ -58,8 +56,6 @@ B05/B07/B09/B11四项有公开来源明确列出的商品URL，但当前淘宝�
 | B14 | 绝缘与热缩管 | 1 set / 1套 | 未找到 | [搜索](https://s.taobao.com/search?q=%E7%83%AD%E7%BC%A9%E7%AE%A1%20%E7%BB%9D%E7%BC%98%E7%89%87%20%E7%94%B5%E5%AD%90) | 仅搜索 |
 | B15 | 60–80cm柔性HDMI | 1 | 未找到 | [搜索](https://s.taobao.com/search?q=FPV%20HDMI%20%E6%9F%94%E6%80%A7%20%E5%90%8C%E8%BD%B4%2080cm) | 后置；接口未确认 |
 | B16 | 中空挂绳及安全脱离件 | 1 set / 1套 | 未找到 | [搜索](https://s.taobao.com/search?q=%E4%B8%AD%E7%A9%BA%20%E7%BC%96%E7%BB%87%20%E6%8C%82%E7%BB%B3%20%E5%AE%89%E5%85%A8%20%E8%84%B1%E7%A6%BB%E6%89%A3) | 后置；需测线缆脱离 |
-| B17 | 带保护3000mAh电池 | 1 | 未找到 | [搜索](https://s.taobao.com/search?q=3000mAh%20%E8%81%9A%E5%90%88%E7%89%A9%20%E9%94%82%E7%94%B5%E6%B1%A0%20%E4%BF%9D%E6%8A%A4%E6%9D%BF) | 可选后置；电流尺寸未测 |
-| B18 | USB-C充电及5V稳压板 | 1 | 未找到 | [搜索](https://s.taobao.com/search?q=USB%20C%20%E9%94%82%E7%94%B5%E6%B1%A0%20%E5%85%85%E7%94%B5%20%E5%8D%87%E5%8E%8B%205V%20%E7%94%B5%E6%BA%90%E7%AE%A1%E7%90%86) | 可选后置；实测后选型 |
 | B19 | 5V高边负载开关 | 1 | 未找到 | [搜索](https://s.taobao.com/search?q=5V%20%E9%AB%98%E8%BE%B9%20%E8%B4%9F%E8%BD%BD%E5%BC%80%E5%85%B3%203.3V%20%E4%BD%BF%E8%83%BD%20%E6%A8%A1%E5%9D%97) | 后置；核实逻辑和反灌 |
 
-B15起为第二批。独立移动电源即可验证能源模块分离，B17/B18属于可选优化。未确认两端接口前不订HDMI线，不能用普通有线转无线CarPlay适配器替代CCPA。
+B15起为第二批。B17/B18已移除，保留编号空缺方便追溯。使用成品充电宝USB 5V供电；检查并补齐合适的USB供电线，其费用未计入剩余物品估算。未确认两端接口前不订HDMI线，不能用普通有线转无线CarPlay适配器替代CCPA。

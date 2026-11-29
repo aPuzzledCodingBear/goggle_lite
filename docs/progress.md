@@ -2,6 +2,8 @@
 
 ## English
 
+[PCB A0.1, mechanical renders, and Raspberry Pi CarPlay handoff](handoff-2026-11-29.md)
+
 ### 2026-11-29 · USB-triggered CarPlay startup
 
 - The CPC200-CCPA now activates FastCarPlay through udev and systemd. The dual-axis keyboard is ready before video starts. Unplugging leaves the app waiting. It reopened the reinserted box under the same process and service invocation. [Setup and rollback](../host/README.md#start-on-usb-insertion)
@@ -56,6 +58,8 @@ The Zero 2 W receives wireless CarPlay from an iPhone through a CPC200-CCPA and 
 The original image passed exact-length readback on the Mac. Earlier first-boot MMC errors were followed by a mismatch between the card's disk identifier and its boot and mount configuration. Restoring the expected identifier enabled boot on the 16 GB card. The earlier intermittent I/O faults were not isolated. Card health, cold starts and sustained reliability are still open.
 
 ## 中文
+
+[PCB A0.1、结构渲染和树莓派 CarPlay 交接](handoff-2026-11-29.md)
 
 ### 2026-11-29 · 插入 CarPlay 盒子后自动启动
 

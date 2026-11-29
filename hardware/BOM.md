@@ -2,9 +2,9 @@
 
 [English](#bill-of-materials) | [中文](#采购清单)
 
-Purpose: validate the physical separation of display, compute, and energy modules. CarPlay is the V1 demonstration workload. The energy module starts as an external 5V power bank; only select a custom battery after measuring the system.
+Purpose: validate the physical separation of display, compute, and energy modules. CarPlay is the V1 demonstration workload. The energy module is a finished power bank supplying USB 5V; no custom battery, charger or boost board is included.
 
-All prices below are **planning estimates in CNY**, not verified live offers. Quantities include spares. See [purchasing links](purchasing.md) and [sourcing evidence](../research/taobao.md) before ordering. No purchase has been made by this project.
+All prices below are **planning estimates in CNY**, not verified live offers. Quantities include spares. See [purchasing links](purchasing.md), [sourcing evidence](../research/taobao.md), and [PCB connector order status](../docs/handoff-2026-11-29.md#采购状态).
 
 ## Batch 1 — bench and mechanical validation
 
@@ -14,7 +14,7 @@ All prices below are **planning estimates in CNY**, not verified live offers. Qu
 | B02 | Carlinkit CPC200-CCPA wireless AutoKit adapter | 1 | 150–300 | Confirm exact AutoKit hardware/firmware; ordinary U2W adapters are not substitutes |
 | B03 | Full-frame goggles | 1 | 40–100 | Measure internal clearance; select clear/tinted lenses for use case |
 | B04 | Bare EC11 encoder with push switch | 2 | 6–16 | One installed, one spare; confirm shaft dimensions for printed wheel |
-| B05 | 6×6mm tactile switch | 5 | 2–5 | Two installed, three spares; confirm height |
+| B05 | 6×6×5mm SPST-NO momentary tactile switch, 4-pin THT, 150gf | 5 | 2–5 | Two used, three spares; B3F-1022 mechanical reference; verify low-current suitability and actual SKU |
 | B06 | 400-point solderless breadboard | 1 | 5–10 | Bench only |
 | B07 | Dupont jumper wires | 1 set | 5–10 | Match male/female ends to headers |
 | B08 | 2.54mm GPIO header | 1 | 2–5 | Zero needs 2×20 if not already fitted |
@@ -32,11 +32,9 @@ All prices below are **planning estimates in CNY**, not verified live offers. Qu
 |---|---|---:|---:|---|
 | B15 | 60–80cm flexible HDMI harness | 1 | 30–80 | Connector types, bend radius and full-length signal validation |
 | B16 | Hollow lanyard and breakaway parts | 1 set | 10–25 | Cable must release along with the strap |
-| B17 | Protected 3000mAh Li-ion polymer battery | 1 | 35–70 | Peak current, dimensions, polarity, temperature |
-| B18 | USB-C charger and regulated 5V power board | 1 | 25–60 | Output capability, protection and load-sharing if needed |
 | B19 | 5V high-side load switch module | 1 | 5–15 | 3.3V logic compatibility, default state and backfeed behavior |
-| | **Batch 2 total** | | **105–250** | |
-| | **Overall estimate** | | **990–2066** | Excludes shipping, new tools and printing consumables |
+| | **Batch 2 total** | | **45–120** | |
+| | **Overall estimate** | | **930–1936** | Excludes shipping, new tools, printing consumables and any missing power bank/USB power cables |
 
 ## Existing equipment and checks
 
@@ -44,7 +42,7 @@ All prices below are **planning estimates in CNY**, not verified live offers. Qu
 - Check: reliable 5V power bank/supply, microSD, multimeter, soldering tools, PETG/TPU, ordinary HDMI monitor.
 - If a USB keyboard and CCPA are needed simultaneously, check for a USB hub; one OTG cable provides only one peripheral port.
 - Do not order a separate MFi chip, the earlier 16-pin wired-to-wireless PCBA, or finished wheels/button caps.
-- Keep the energy module detachable from the compute enclosure. A custom battery is optional; an external power bank is sufficient to validate this module boundary.
+- Keep the energy module detachable from the compute enclosure. Use a finished USB power bank; no custom battery or charging board is included.
 
 ## Questions before buying core parts (not sent to sellers)
 
@@ -66,7 +64,7 @@ CCPA: confirm the CPC200-CCPA wireless model for Android AutoKit, label/hardware
 | B02 | Carlinkit CPC200-CCPA 无线 AutoKit | 1个 | 150–300 | 确认具体版本支持AutoKit，不买普通U2W转换器 |
 | B03 | 全包围式风镜 | 1副 | 40–100 | 需实测内部空间，灰/透明镜片按用途选择 |
 | B04 | EC11 带按压裸编码器 | 2个 | 6–16 | 1用1备，确认轴形和轴长以打印滚轮 |
-| B05 | 6×6mm 轻触开关 | 5个 | 2–5 | 2用3备，确认高度 |
+| B05 | 6×6×5mm四脚直插轻触开关，常开自复位，150gf | 5个 | 2–5 | 2用3备；B3F-1022机械参考，核实微电流适用性及SKU |
 | B06 | 400孔面包板 | 1块 | 5–10 | 仅验证，不进最终装配 |
 | B07 | 杜邦线 | 1套 | 5–10 | 公母组合匹配实际排针 |
 | B08 | 2.54mm GPIO 排针 | 1条 | 2–5 | Zero未焊针时需要 |
@@ -84,11 +82,9 @@ CCPA: confirm the CPC200-CCPA wireless model for Android AutoKit, label/hardware
 |---|---|---:|---:|---|
 | B15 | 60–80cm 超柔 HDMI 线束 | 1根 | 30–80 | 两端插座、弯曲半径、全长信号稳定性 |
 | B16 | 中空挂绳及安全脱离件 | 1套 | 10–25 | 脱离时线缆不能继续承受牵拉 |
-| B17 | 带保护3000mAh锂电池 | 1块 | 35–70 | 峰值电流、尺寸、极性和温升 |
-| B18 | USB-C充电 + 5V稳压管理板 | 1块 | 25–60 | 稳定输出、保护、是否支持边充边用需确认 |
 | B19 | 5V高边负载开关模组 | 1块 | 5–15 | 3.3V逻辑兼容，电流、默认状态和反灌行为 |
-| | **第二批小计** | | **105–250** | |
-| | **全部预算** | | **990–2066** | 不含运费及新增工具/打印耗材 |
+| | **第二批小计** | | **45–120** | |
+| | **全部预算** | | **930–1936** | 不含运费、新增工具/打印耗材，以及缺少时的充电宝/USB供电线 |
 
 ## 已有与检查项
 
@@ -103,4 +99,4 @@ OL23：请提供HDMI套件实际照片、接口型号、可接受输入时序/ED
 
 CCPA：请确认是可在安卓主机运行AutoKit的CPC200-CCPA无线版，提供铭牌/硬件版本/固件版本和USB VID:PID。我们以Linux FastCarPlay接入，不能仅以“支持无线CarPlay”判断兼容。询问不匹配时的退换条件。
 
-模块分离约束：能源模块需可从计算模块外壳拆离；独立移动电源即可完成该边界验证，自制电池不是V1前置条件。
+模块分离约束：能源模块需可从计算模块外壳拆离；使用成品充电宝USB 5V供电，不做自制电池及充电板。

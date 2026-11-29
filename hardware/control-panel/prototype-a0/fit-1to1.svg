@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="210mm" height="297mm" viewBox="0 0 210 297">
+<title>A0.1 两板 1:1 对位与孔位确认</title>
+<style>
+text {font-family:"PingFang SC", Helvetica, sans-serif; font-size:3.2px; fill:#203542}
+.bold {font-size:4px; font-weight:700}
+.edge {fill:#f4faf8; stroke:#19333b; stroke-width:.25}
+.pth {fill:#fff; stroke:#277267; stroke-width:.16}
+.npth {fill:#fac886; stroke:#a75c23; stroke-width:.17}
+.trial {fill:none;stroke:#739098;stroke-width:.2;stroke-dasharray:1 .7}
+.ruler {fill:none;stroke:#19333b;stroke-width:.25}
+</style>
+<rect width="210" height="297" fill="#fff"/>
+<text x="14" y="15" class="bold">A0.1 两板 1:1 对位图</text>
+<text x="14" y="22" class="">A4 按 100% 打印。横、竖两个标尺各量一次，读数都须在 99.5–100.5 mm。</text>
+<text x="14" y="29" class="">圈内为成品孔尺寸。橙色孔为 JST 定位柱孔。正视图以板件上表面为准。</text>
+<text x="14" y="46" class="bold">控制面板 PCB · 86 × 48 mm</text>
+<rect x="14" y="57" width="86.0" height="48.0" class="edge"/>
+<rect x="10.0" y="54.0" width="94" height="44" class="trial"/>
+<path d="M27.2 76.0h3.6 M29.0 74.2v3.6" class="trial"/>
+<text x="31.0" y="74.5" class="">X</text>
+<path d="M60.2 76.0h3.6 M62.0 74.2v3.6" class="trial"/>
+<text x="64.0" y="74.5" class="">Y</text>
+<path d="M89.2 76.0h3.6 M91.0 74.2v3.6" class="trial"/>
+<text x="93.0" y="74.5" class="">返回</text>
+<circle cx="49.5000" cy="61.7000" r="0.5750" class="npth"/>
+<circle cx="51.0000" cy="60.0000" r="0.4000" class="pth"/>
+<circle cx="53.0000" cy="60.0000" r="0.4000" class="pth"/>
+<circle cx="55.0000" cy="60.0000" r="0.4000" class="pth"/>
+<circle cx="57.0000" cy="60.0000" r="0.4000" class="pth"/>
+<circle cx="59.0000" cy="60.0000" r="0.4000" class="pth"/>
+<circle cx="61.0000" cy="60.0000" r="0.4000" class="pth"/>
+<circle cx="63.0000" cy="60.0000" r="0.4000" class="pth"/>
+<circle cx="65.0000" cy="60.0000" r="0.4000" class="pth"/>
+<text x="51.0" y="64.0" class="">J1</text>
+<circle cx="22.6500" cy="102.0000" r="0.5250" class="pth"/>
+<circle cx="25.1900" cy="102.0000" r="0.5250" class="pth"/>
+<circle cx="27.7300" cy="102.0000" r="0.5250" class="pth"/>
+<circle cx="30.2700" cy="102.0000" r="0.5250" class="pth"/>
+<circle cx="32.8100" cy="102.0000" r="0.5250" class="pth"/>
+<circle cx="35.3500" cy="102.0000" r="0.5250" class="pth"/>
+<text x="22.65" y="99.0" class="">J2</text>
+<circle cx="55.6500" cy="102.0000" r="0.5250" class="pth"/>
+<circle cx="58.1900" cy="102.0000" r="0.5250" class="pth"/>
+<circle cx="60.7300" cy="102.0000" r="0.5250" class="pth"/>
+<circle cx="63.2700" cy="102.0000" r="0.5250" class="pth"/>
+<circle cx="65.8100" cy="102.0000" r="0.5250" class="pth"/>
+<circle cx="68.3500" cy="102.0000" r="0.5250" class="pth"/>
+<text x="55.65" y="99.0" class="">J3</text>
+<circle cx="87.7500" cy="73.7500" r="0.5000" class="pth"/>
+<circle cx="87.7500" cy="78.2500" r="0.5000" class="pth"/>
+<circle cx="94.2500" cy="73.7500" r="0.5000" class="pth"/>
+<circle cx="94.2500" cy="78.2500" r="0.5000" class="pth"/>
+<text x="87.75" y="69.75" class="">SW1</text>
+<text x="111" y="65" class="">实线为当前 PCB 边。</text>
+<text x="111" y="71" class="">虚线为 94 × 44 mm 面板投影。</text>
+<text x="111" y="77" class="">把旋钮轴对在 X、Y 十字。</text>
+<text x="111" y="83" class="">两只母座在 PCB 反面，</text>
+<text x="111" y="89" class="">先用实物核对插合面和高度。</text>
+<text x="111" y="95" class="">方位需与原理图针序一致。</text>
+<text x="14" y="135" class="bold">Pi 转接 PCB · 56 × 18 mm</text>
+<rect x="14" y="146" width="56.0" height="18.0" class="edge"/>
+<circle cx="21.0000" cy="159.4500" r="0.5750" class="npth"/>
+<circle cx="22.5000" cy="157.7500" r="0.4000" class="pth"/>
+<circle cx="24.5000" cy="157.7500" r="0.4000" class="pth"/>
+<circle cx="26.5000" cy="157.7500" r="0.4000" class="pth"/>
+<circle cx="28.5000" cy="157.7500" r="0.4000" class="pth"/>
+<circle cx="30.5000" cy="157.7500" r="0.4000" class="pth"/>
+<circle cx="32.5000" cy="157.7500" r="0.4000" class="pth"/>
+<circle cx="34.5000" cy="157.7500" r="0.4000" class="pth"/>
+<circle cx="36.5000" cy="157.7500" r="0.4000" class="pth"/>
+<text x="22.5" y="161.75" class="">J1</text>
+<circle cx="17.8700" cy="151.0000" r="0.5250" class="pth"/>
+<circle cx="17.8700" cy="148.4600" r="0.5250" class="pth"/>
+<circle cx="20.4100" cy="151.0000" r="0.5250" class="pth"/>
+<circle cx="20.4100" cy="148.4600" r="0.5250" class="pth"/>
+<circle cx="22.9500" cy="151.0000" r="0.5250" class="pth"/>
+<circle cx="22.9500" cy="148.4600" r="0.5250" class="pth"/>
+<circle cx="25.4900" cy="151.0000" r="0.5250" class="pth"/>
+<circle cx="25.4900" cy="148.4600" r="0.5250" class="pth"/>
+<circle cx="28.0300" cy="151.0000" r="0.5250" class="pth"/>
+<circle cx="28.0300" cy="148.4600" r="0.5250" class="pth"/>
+<circle cx="30.5700" cy="151.0000" r="0.5250" class="pth"/>
+<circle cx="30.5700" cy="148.4600" r="0.5250" class="pth"/>
+<circle cx="33.1100" cy="151.0000" r="0.5250" class="pth"/>
+<circle cx="33.1100" cy="148.4600" r="0.5250" class="pth"/>
+<circle cx="35.6500" cy="151.0000" r="0.5250" class="pth"/>
+<circle cx="35.6500" cy="148.4600" r="0.5250" class="pth"/>
+<circle cx="38.1900" cy="151.0000" r="0.5250" class="pth"/>
+<circle cx="38.1900" cy="148.4600" r="0.5250" class="pth"/>
+<circle cx="40.7300" cy="151.0000" r="0.5250" class="pth"/>
+<circle cx="40.7300" cy="148.4600" r="0.5250" class="pth"/>
+<circle cx="43.2700" cy="151.0000" r="0.5250" class="pth"/>
+<circle cx="43.2700" cy="148.4600" r="0.5250" class="pth"/>
+<circle cx="45.8100" cy="151.0000" r="0.5250" class="pth"/>
+<circle cx="45.8100" cy="148.4600" r="0.5250" class="pth"/>
+<circle cx="48.3500" cy="151.0000" r="0.5250" class="pth"/>
+<circle cx="48.3500" cy="148.4600" r="0.5250" class="pth"/>
+<circle cx="50.8900" cy="151.0000" r="0.5250" class="pth"/>
+<circle cx="50.8900" cy="148.4600" r="0.5250" class="pth"/>
+<circle cx="53.4300" cy="151.0000" r="0.5250" class="pth"/>
+<circle cx="53.4300" cy="148.4600" r="0.5250" class="pth"/>
+<circle cx="55.9700" cy="151.0000" r="0.5250" class="pth"/>
+<circle cx="55.9700" cy="148.4600" r="0.5250" class="pth"/>
+<circle cx="58.5100" cy="151.0000" r="0.5250" class="pth"/>
+<circle cx="58.5100" cy="148.4600" r="0.5250" class="pth"/>
+<circle cx="61.0500" cy="151.0000" r="0.5250" class="pth"/>
+<circle cx="61.0500" cy="148.4600" r="0.5250" class="pth"/>
+<circle cx="63.5900" cy="151.0000" r="0.5250" class="pth"/>
+<circle cx="63.5900" cy="148.4600" r="0.5250" class="pth"/>
+<circle cx="66.1300" cy="151.0000" r="0.5250" class="pth"/>
+<circle cx="66.1300" cy="148.4600" r="0.5250" class="pth"/>
+<text x="17.87" y="155.0" class="">1</text>
+<text x="111" y="154" class="">Pi 40 针母座在反面。</text>
+<text x="111" y="160" class="">1 号脚要与 Pi 的 1 号脚重合。</text>
+<text x="111" y="166" class="">试配时确认导向先于针脚接触。</text>
+<path d="M14 224 v-4 m0 2 h100 m0 2 v-4" class="ruler"/>
+<text x="46" y="230" class="">100 mm 横向标尺</text>
+<path d="M194 49 h4 m-2 0 v100 m-2 0 h4" class="ruler"/>
+<text x="202" y="99" text-anchor="middle" transform="rotate(-90 202 99)">100 mm 纵向标尺</text>
+<text x="14" y="254" class="">从这张图可核对孔距和平面位置。母座叠高和按压行程使用实际器件确认。</text>
+</svg>

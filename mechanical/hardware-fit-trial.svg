@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="210mm" height="297mm" viewBox="0 0 210 297">
+  <title>Goggle Lite hardware fit trial</title>
+  <desc>A4 measurement sheet with full-scale panel and Raspberry Pi outlines, a hat-brim section diagram and two 100 mm calibration rulers.</desc>
+  <style>
+    text { font-size: 3.1px; font-family: Helvetica, Arial, sans-serif; fill: #18252f; }
+    .heading { font-size: 4.3px; font-weight: 700; }
+    .label { font-weight: 700; }
+    .outline { stroke: #18252f; stroke-width: 0.25; fill: none; }
+    .draft { stroke: #35617c; stroke-width: 0.3; stroke-dasharray: 1.4 0.9; fill: none; }
+    .light { stroke: #63737d; stroke-width: 0.22; fill: none; }
+  </style>
+  <text class="heading" x="12" y="13">Goggle Lite / hardware fit trial</text>
+  <text x="12" y="19">A4, print at 100%. Both 100 mm rules must read 99.5–100.5 mm.</text>
+  <text x="12" y="24">Trace parts and plugged cables. Hole centers shown for alignment only.</text>
+
+  <g id="panel">
+    <text class="label" x="12" y="35">Control panel / front view / 94 × 44 mm trial face</text>
+    <rect class="draft" x="12" y="40" width="94" height="44"/>
+    <g class="outline">
+      <path id="x-center" d="M 28 62 h 6 M 31 59 v 6"/>
+      <path id="y-center" d="M 61 62 h 6 M 64 59 v 6"/>
+      <path id="back-center" d="M 90 62 h 6 M 93 59 v 6"/>
+    </g>
+    <g text-anchor="middle">
+      <text x="31" y="72">X</text><text x="64" y="72">Y</text><text x="93" y="72">Back</text>
+    </g>
+    <text x="113" y="44">Align shafts from the user side.</text>
+    <text x="113" y="51">Mark the module outline, mounting</text>
+    <text x="113" y="56">surface and socket mating direction.</text>
+    <text x="113" y="64">Check full press and return travel.</text>
+    <text x="113" y="72">PCB outline and holes TBD.</text>
+  </g>
+
+  <g id="pi">
+    <text class="label" x="12" y="99">Pi Zero 2 W / component side / 65 × 30 mm</text>
+    <rect class="outline" x="12" y="105" width="65" height="30"/>
+    <g class="outline">
+      <circle cx="15.5" cy="108.5" r="0.65"/><circle cx="73.5" cy="108.5" r="0.65"/>
+      <circle cx="15.5" cy="131.5" r="0.65"/><circle cx="73.5" cy="131.5" r="0.65"/>
+    </g>
+    <text x="36" y="117">GPIO edge</text>
+    <text x="32" y="126">Connector edge ↓</text>
+    <path class="light" d="M 12 153 H 77"/>
+    <text x="12" y="159">Trace the outline of each plugged cable below the board.</text>
+    <text x="84" y="105">Hold Pi with GPIO edge up.</text>
+    <text x="84" y="112">Plug Mini HDMI, OTG DATA and</text>
+    <text x="84" y="117">PWR IN in at the same time.</text>
+    <text x="84" y="125">Keep CCPA and OTG outside the box.</text>
+    <text x="84" y="132">Trace each plug and its removal path.</text>
+  </g>
+
+  <g id="brim">
+    <text class="label" x="12" y="176">Hat brim and OL23 / section sketch / schematic only</text>
+    <path class="outline" d="M 14 191 Q 47 184 80 190 L 80 193 Q 47 187 14 194 Z"/>
+    <path class="light" d="M 64 188 v 3 m -2 -3 h 4 m -4 3 h 4"/>
+    <path class="light" d="M 56 204 h 24 m -24 -2 v 4 m 24 -4 v 4"/>
+    <text x="12" y="206">A / brim thickness at contact</text>
+    <text x="54" y="212">B / available clamp depth</text>
+    <text x="92" y="190">A: ______ mm    B: ______ mm</text>
+    <text x="92" y="197">Mark contact edges and brim bend.</text>
+    <text x="92" y="204">OL23 support faces: add location and L × W × H.</text>
+    <text x="92" y="211">Trace HDMI plug and FPC exit on the real part.</text>
+  </g>
+
+  <g id="calibration">
+    <path class="outline" d="M 12 247 v -4 m 0 2 h 100 m 0 2 v -4"/>
+    <text x="62" y="253" text-anchor="middle">100 mm horizontal</text>
+    <path class="outline" d="M 192 45 h 4 m -2 0 v 100 m -2 0 h 4"/>
+    <text x="200" y="95" text-anchor="middle" transform="rotate(-90 200 95)">100 mm vertical</text>
+    <text x="12" y="268">Part/revision: ____________________  Tool/reading repeatability: ____________________</text>
+    <text x="12" y="276">Required before fabrication: mating depth, height stack, mounting holes and cable envelopes.</text>
+  </g>
+</svg>

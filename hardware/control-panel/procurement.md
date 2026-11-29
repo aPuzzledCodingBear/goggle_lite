@@ -1,5 +1,7 @@
 # 控制面板 PCB · 采购初稿
 
+当前用于买样和工艺预审的料号、焊盘及板件规格见 [A0.1 规格](prototype-a0/README.md)。母座样件按一套盒子买 **2 只 SSW-106-02-F-S-RA** 和 **1 只 SSW-120-01-T-D**，先做断电插合检查。[六位直角母座](https://www.samtec.com/zh/products/ssw-106-02-f-s-ra) · [Pi 40 针直插母座](https://www.samtec.com/zh/products/ssw-120-01-t-d)
+
 数量按一套盒子。下表可用于准备样品和询价，板厂下单、EC11 母座和固定件按最终配合图确认。
 
 | 件 | 数量 | 型号或下单条件 |
