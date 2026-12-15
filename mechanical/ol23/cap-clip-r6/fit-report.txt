@@ -1,0 +1,315 @@
+01_Head_HDMI_side_exit 15499.0 (13.6, 33.2, 134.0)
+02_Optics_FPC_cover 3779.94 (76.0, 22.9, 2.2)
+03_HDMI_cover_with_window 2026.12 (45.0, 22.9, 2.2)
+04_PCB_sled 915.0 (43.2, 14.84, 1.6)
+05_One_piece_C_clamp 13856.59 (31.81, 30.45, 63.76)
+06_Guided_pressure_pad 749.86 (15.9, 9.7, 22.0)
+07_Pitch_quick_socket 5796.66 (25.96, 29.51, 30.26)
+08_Optics_keeper 114.79 (11.95, 6.3, 11.65)
+nominal HDMI plug sweep vs head along side face 0
+nominal HDMI plug sweep vs cover 0
+nominal HDMI plug sweep vs tray 0
+pressure shoe nominal position vs clamp 0
+pressure shoe travel -1.5 0
+pressure shoe travel -0.75 0
+pressure shoe travel 0 0
+pressure shoe travel 0.75 0
+pressure shoe travel 1.5 0
+pressure shoe travel 2.25 0
+pitch -15 head / fixed clamp 0
+pitch -15 front cover / fixed clamp 0
+pitch -15 HDMI cover / fixed clamp 0
+pitch -15 PCB sled / fixed clamp 0
+pitch -15 PCB nominal / fixed clamp 0
+pitch -15 optic keeper / fixed clamp 0
+pitch -15 pitch receiver / fixed clamp 0
+pitch -15 / fixed knob 0
+pitch -15 / M3 lock pin free inside moving slot 0
+pitch -12 head / fixed clamp 0
+pitch -12 front cover / fixed clamp 0
+pitch -12 HDMI cover / fixed clamp 0
+pitch -12 PCB sled / fixed clamp 0
+pitch -12 PCB nominal / fixed clamp 0
+pitch -12 optic keeper / fixed clamp 0
+pitch -12 pitch receiver / fixed clamp 0
+pitch -12 / fixed knob 0
+pitch -12 / M3 lock pin free inside moving slot 0
+pitch -9 head / fixed clamp 0
+pitch -9 front cover / fixed clamp 0
+pitch -9 HDMI cover / fixed clamp 0
+pitch -9 PCB sled / fixed clamp 0
+pitch -9 PCB nominal / fixed clamp 0
+pitch -9 optic keeper / fixed clamp 0
+pitch -9 pitch receiver / fixed clamp 0
+pitch -9 / fixed knob 0
+pitch -9 / M3 lock pin free inside moving slot 0
+pitch -6 head / fixed clamp 0
+pitch -6 front cover / fixed clamp 0
+pitch -6 HDMI cover / fixed clamp 0
+pitch -6 PCB sled / fixed clamp 0
+pitch -6 PCB nominal / fixed clamp 0
+pitch -6 optic keeper / fixed clamp 0
+pitch -6 pitch receiver / fixed clamp 0
+pitch -6 / fixed knob 0
+pitch -6 / M3 lock pin free inside moving slot 0
+pitch -3 head / fixed clamp 0
+pitch -3 front cover / fixed clamp 0
+pitch -3 HDMI cover / fixed clamp 0
+pitch -3 PCB sled / fixed clamp 0
+pitch -3 PCB nominal / fixed clamp 0
+pitch -3 optic keeper / fixed clamp 0
+pitch -3 pitch receiver / fixed clamp 0
+pitch -3 / fixed knob 0
+pitch -3 / M3 lock pin free inside moving slot 0
+pitch 0 head / fixed clamp 0
+pitch 0 front cover / fixed clamp 0
+pitch 0 HDMI cover / fixed clamp 0
+pitch 0 PCB sled / fixed clamp 0
+pitch 0 PCB nominal / fixed clamp 0
+pitch 0 optic keeper / fixed clamp 0
+pitch 0 pitch receiver / fixed clamp 0
+pitch 0 / fixed knob 0
+pitch 0 / M3 lock pin free inside moving slot 0
+pitch 3 head / fixed clamp 0
+pitch 3 front cover / fixed clamp 0
+pitch 3 HDMI cover / fixed clamp 0
+pitch 3 PCB sled / fixed clamp 0
+pitch 3 PCB nominal / fixed clamp 0
+pitch 3 optic keeper / fixed clamp 0
+pitch 3 pitch receiver / fixed clamp 0
+pitch 3 / fixed knob 0
+pitch 3 / M3 lock pin free inside moving slot 0
+pitch 6 head / fixed clamp 0
+pitch 6 front cover / fixed clamp 0
+pitch 6 HDMI cover / fixed clamp 0
+pitch 6 PCB sled / fixed clamp 0
+pitch 6 PCB nominal / fixed clamp 0
+pitch 6 optic keeper / fixed clamp 0
+pitch 6 pitch receiver / fixed clamp 0
+pitch 6 / fixed knob 0
+pitch 6 / M3 lock pin free inside moving slot 0
+pitch 9 head / fixed clamp 0
+pitch 9 front cover / fixed clamp 0
+pitch 9 HDMI cover / fixed clamp 0
+pitch 9 PCB sled / fixed clamp 0
+pitch 9 PCB nominal / fixed clamp 0
+pitch 9 optic keeper / fixed clamp 0
+pitch 9 pitch receiver / fixed clamp 0
+pitch 9 / fixed knob 0
+pitch 9 / M3 lock pin free inside moving slot 0
+pitch 12 head / fixed clamp 0
+pitch 12 front cover / fixed clamp 0
+pitch 12 HDMI cover / fixed clamp 0
+pitch 12 PCB sled / fixed clamp 0
+pitch 12 PCB nominal / fixed clamp 0
+pitch 12 optic keeper / fixed clamp 0
+pitch 12 pitch receiver / fixed clamp 0
+pitch 12 / fixed knob 0
+pitch 12 / M3 lock pin free inside moving slot 0
+pitch 15 head / fixed clamp 0
+pitch 15 front cover / fixed clamp 0
+pitch 15 HDMI cover / fixed clamp 0
+pitch 15 PCB sled / fixed clamp 0
+pitch 15 PCB nominal / fixed clamp 0
+pitch 15 optic keeper / fixed clamp 0
+pitch 15 pitch receiver / fixed clamp 0
+pitch 15 / fixed knob 0
+pitch 15 / M3 lock pin free inside moving slot 0
+quick withdrawal -15 0 head / C-clamp 0
+quick withdrawal -15 0 head / receiver 0
+quick withdrawal -15 0 cover / C-clamp 0
+quick withdrawal -15 0 cover / receiver 0
+quick withdrawal -15 0 keeper / C-clamp 0
+quick withdrawal -15 0 keeper / receiver 0
+quick withdrawal -15 3 head / C-clamp 0
+quick withdrawal -15 3 head / receiver 0
+quick withdrawal -15 3 cover / C-clamp 0
+quick withdrawal -15 3 cover / receiver 0
+quick withdrawal -15 3 keeper / C-clamp 0
+quick withdrawal -15 3 keeper / receiver 0
+quick withdrawal -15 6 head / C-clamp 0
+quick withdrawal -15 6 head / receiver 0
+quick withdrawal -15 6 cover / C-clamp 0
+quick withdrawal -15 6 cover / receiver 0
+quick withdrawal -15 6 keeper / C-clamp 0
+quick withdrawal -15 6 keeper / receiver 0
+quick withdrawal -15 9 head / C-clamp 0
+quick withdrawal -15 9 head / receiver 0
+quick withdrawal -15 9 cover / C-clamp 0
+quick withdrawal -15 9 cover / receiver 0
+quick withdrawal -15 9 keeper / C-clamp 0
+quick withdrawal -15 9 keeper / receiver 0
+quick withdrawal -15 12 head / C-clamp 0
+quick withdrawal -15 12 head / receiver 0
+quick withdrawal -15 12 cover / C-clamp 0
+quick withdrawal -15 12 cover / receiver 0
+quick withdrawal -15 12 keeper / C-clamp 0
+quick withdrawal -15 12 keeper / receiver 0
+quick withdrawal -15 15 head / C-clamp 0
+quick withdrawal -15 15 head / receiver 0
+quick withdrawal -15 15 cover / C-clamp 0
+quick withdrawal -15 15 cover / receiver 0
+quick withdrawal -15 15 keeper / C-clamp 0
+quick withdrawal -15 15 keeper / receiver 0
+quick withdrawal -15 18 head / C-clamp 0
+quick withdrawal -15 18 head / receiver 0
+quick withdrawal -15 18 cover / C-clamp 0
+quick withdrawal -15 18 cover / receiver 0
+quick withdrawal -15 18 keeper / C-clamp 0
+quick withdrawal -15 18 keeper / receiver 0
+quick withdrawal -15 21 head / C-clamp 0
+quick withdrawal -15 21 head / receiver 0
+quick withdrawal -15 21 cover / C-clamp 0
+quick withdrawal -15 21 cover / receiver 0
+quick withdrawal -15 21 keeper / C-clamp 0
+quick withdrawal -15 21 keeper / receiver 0
+quick withdrawal -15 24 head / C-clamp 0
+quick withdrawal -15 24 head / receiver 0
+quick withdrawal -15 24 cover / C-clamp 0
+quick withdrawal -15 24 cover / receiver 0
+quick withdrawal -15 24 keeper / C-clamp 0
+quick withdrawal -15 24 keeper / receiver 0
+quick withdrawal -15 27 head / C-clamp 0
+quick withdrawal -15 27 head / receiver 0
+quick withdrawal -15 27 cover / C-clamp 0
+quick withdrawal -15 27 cover / receiver 0
+quick withdrawal -15 27 keeper / C-clamp 0
+quick withdrawal -15 27 keeper / receiver 0
+quick withdrawal -15 30 head / C-clamp 0
+quick withdrawal -15 30 head / receiver 0
+quick withdrawal -15 30 cover / C-clamp 0
+quick withdrawal -15 30 cover / receiver 0
+quick withdrawal -15 30 keeper / C-clamp 0
+quick withdrawal -15 30 keeper / receiver 0
+quick withdrawal 0 0 head / C-clamp 0
+quick withdrawal 0 0 head / receiver 0
+quick withdrawal 0 0 cover / C-clamp 0
+quick withdrawal 0 0 cover / receiver 0
+quick withdrawal 0 0 keeper / C-clamp 0
+quick withdrawal 0 0 keeper / receiver 0
+quick withdrawal 0 3 head / C-clamp 0
+quick withdrawal 0 3 head / receiver 0
+quick withdrawal 0 3 cover / C-clamp 0
+quick withdrawal 0 3 cover / receiver 0
+quick withdrawal 0 3 keeper / C-clamp 0
+quick withdrawal 0 3 keeper / receiver 0
+quick withdrawal 0 6 head / C-clamp 0
+quick withdrawal 0 6 head / receiver 0
+quick withdrawal 0 6 cover / C-clamp 0
+quick withdrawal 0 6 cover / receiver 0
+quick withdrawal 0 6 keeper / C-clamp 0
+quick withdrawal 0 6 keeper / receiver 0
+quick withdrawal 0 9 head / C-clamp 0
+quick withdrawal 0 9 head / receiver 0
+quick withdrawal 0 9 cover / C-clamp 0
+quick withdrawal 0 9 cover / receiver 0
+quick withdrawal 0 9 keeper / C-clamp 0
+quick withdrawal 0 9 keeper / receiver 0
+quick withdrawal 0 12 head / C-clamp 0
+quick withdrawal 0 12 head / receiver 0
+quick withdrawal 0 12 cover / C-clamp 0
+quick withdrawal 0 12 cover / receiver 0
+quick withdrawal 0 12 keeper / C-clamp 0
+quick withdrawal 0 12 keeper / receiver 0
+quick withdrawal 0 15 head / C-clamp 0
+quick withdrawal 0 15 head / receiver 0
+quick withdrawal 0 15 cover / C-clamp 0
+quick withdrawal 0 15 cover / receiver 0
+quick withdrawal 0 15 keeper / C-clamp 0
+quick withdrawal 0 15 keeper / receiver 0
+quick withdrawal 0 18 head / C-clamp 0
+quick withdrawal 0 18 head / receiver 0
+quick withdrawal 0 18 cover / C-clamp 0
+quick withdrawal 0 18 cover / receiver 0
+quick withdrawal 0 18 keeper / C-clamp 0
+quick withdrawal 0 18 keeper / receiver 0
+quick withdrawal 0 21 head / C-clamp 0
+quick withdrawal 0 21 head / receiver 0
+quick withdrawal 0 21 cover / C-clamp 0
+quick withdrawal 0 21 cover / receiver 0
+quick withdrawal 0 21 keeper / C-clamp 0
+quick withdrawal 0 21 keeper / receiver 0
+quick withdrawal 0 24 head / C-clamp 0
+quick withdrawal 0 24 head / receiver 0
+quick withdrawal 0 24 cover / C-clamp 0
+quick withdrawal 0 24 cover / receiver 0
+quick withdrawal 0 24 keeper / C-clamp 0
+quick withdrawal 0 24 keeper / receiver 0
+quick withdrawal 0 27 head / C-clamp 0
+quick withdrawal 0 27 head / receiver 0
+quick withdrawal 0 27 cover / C-clamp 0
+quick withdrawal 0 27 cover / receiver 0
+quick withdrawal 0 27 keeper / C-clamp 0
+quick withdrawal 0 27 keeper / receiver 0
+quick withdrawal 0 30 head / C-clamp 0
+quick withdrawal 0 30 head / receiver 0
+quick withdrawal 0 30 cover / C-clamp 0
+quick withdrawal 0 30 cover / receiver 0
+quick withdrawal 0 30 keeper / C-clamp 0
+quick withdrawal 0 30 keeper / receiver 0
+quick withdrawal 15 0 head / C-clamp 0
+quick withdrawal 15 0 head / receiver 0
+quick withdrawal 15 0 cover / C-clamp 0
+quick withdrawal 15 0 cover / receiver 0
+quick withdrawal 15 0 keeper / C-clamp 0
+quick withdrawal 15 0 keeper / receiver 0
+quick withdrawal 15 3 head / C-clamp 0
+quick withdrawal 15 3 head / receiver 0
+quick withdrawal 15 3 cover / C-clamp 0
+quick withdrawal 15 3 cover / receiver 0
+quick withdrawal 15 3 keeper / C-clamp 0
+quick withdrawal 15 3 keeper / receiver 0
+quick withdrawal 15 6 head / C-clamp 0
+quick withdrawal 15 6 head / receiver 0
+quick withdrawal 15 6 cover / C-clamp 0
+quick withdrawal 15 6 cover / receiver 0
+quick withdrawal 15 6 keeper / C-clamp 0
+quick withdrawal 15 6 keeper / receiver 0
+quick withdrawal 15 9 head / C-clamp 0
+quick withdrawal 15 9 head / receiver 0
+quick withdrawal 15 9 cover / C-clamp 0
+quick withdrawal 15 9 cover / receiver 0
+quick withdrawal 15 9 keeper / C-clamp 0
+quick withdrawal 15 9 keeper / receiver 0
+quick withdrawal 15 12 head / C-clamp 0
+quick withdrawal 15 12 head / receiver 0
+quick withdrawal 15 12 cover / C-clamp 0
+quick withdrawal 15 12 cover / receiver 0
+quick withdrawal 15 12 keeper / C-clamp 0
+quick withdrawal 15 12 keeper / receiver 0
+quick withdrawal 15 15 head / C-clamp 0
+quick withdrawal 15 15 head / receiver 0
+quick withdrawal 15 15 cover / C-clamp 0
+quick withdrawal 15 15 cover / receiver 0
+quick withdrawal 15 15 keeper / C-clamp 0
+quick withdrawal 15 15 keeper / receiver 0
+quick withdrawal 15 18 head / C-clamp 0
+quick withdrawal 15 18 head / receiver 0
+quick withdrawal 15 18 cover / C-clamp 0
+quick withdrawal 15 18 cover / receiver 0
+quick withdrawal 15 18 keeper / C-clamp 0
+quick withdrawal 15 18 keeper / receiver 0
+quick withdrawal 15 21 head / C-clamp 0
+quick withdrawal 15 21 head / receiver 0
+quick withdrawal 15 21 cover / C-clamp 0
+quick withdrawal 15 21 cover / receiver 0
+quick withdrawal 15 21 keeper / C-clamp 0
+quick withdrawal 15 21 keeper / receiver 0
+quick withdrawal 15 24 head / C-clamp 0
+quick withdrawal 15 24 head / receiver 0
+quick withdrawal 15 24 cover / C-clamp 0
+quick withdrawal 15 24 cover / receiver 0
+quick withdrawal 15 24 keeper / C-clamp 0
+quick withdrawal 15 24 keeper / receiver 0
+quick withdrawal 15 27 head / C-clamp 0
+quick withdrawal 15 27 head / receiver 0
+quick withdrawal 15 27 cover / C-clamp 0
+quick withdrawal 15 27 cover / receiver 0
+quick withdrawal 15 27 keeper / C-clamp 0
+quick withdrawal 15 27 keeper / receiver 0
+quick withdrawal 15 30 head / C-clamp 0
+quick withdrawal 15 30 head / receiver 0
+quick withdrawal 15 30 cover / C-clamp 0
+quick withdrawal 15 30 cover / receiver 0
+quick withdrawal 15 30 keeper / C-clamp 0
+quick withdrawal 15 30 keeper / receiver 0

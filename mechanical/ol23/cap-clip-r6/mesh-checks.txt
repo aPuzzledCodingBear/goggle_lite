@@ -1,0 +1,8 @@
+01_Head_HDMI_side_exit.stl: 4262 triangles; oriented watertight
+02_Optics_FPC_cover.stl: 2132 triangles; oriented watertight
+03_HDMI_cover_with_window.stl: 868 triangles; oriented watertight
+04_PCB_sled.stl: 892 triangles; oriented watertight
+05_One_piece_C_clamp.stl: 3320 triangles; oriented watertight
+06_Guided_pressure_pad.stl: 1272 triangles; oriented watertight
+07_Pitch_quick_socket.stl: 2536 triangles; oriented watertight
+08_Optics_keeper.stl: 456 triangles; oriented watertight
