@@ -1,0 +1,9 @@
+face/base: 0.000000 mm3 hard overlap
+X knob/face: 0.000000 mm3 hard overlap
+Y knob/face: 0.000000 mm3 hard overlap
+Back cap/face: 0.000000 mm3 hard overlap
+A0.1 PCB outline/base: 0.000000 mm3 hard overlap
+A0.1 PCB outline/face: 0.000000 mm3 hard overlap
+Pi outline/base: 0.000000 mm3 hard overlap
+adapter envelope/base: 0.000000 mm3 hard overlap
+common external slot screening box: 0.000000 mm3 hard overlap

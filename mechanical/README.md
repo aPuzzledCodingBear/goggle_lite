@@ -53,3 +53,7 @@ The optical assembly must not contact the eye during slipping or impact. Reversi
 先测量板孔、最高器件、连接器及插头包络、风镜净深和眼部间隙，再设计壳体。目标约80×50×30mm不是定稿尺寸。PETG做硬结构，TPU做缓冲，测试打印配合后再总装。
 
 光机不得在佩戴滑动或受冲击时接触眼部；可逆改装不代表保留风镜原有防冲击认证。首次验证在静止受控环境进行。
+
+## R6 + C0 print pack
+
+[Right-eye cap clip and control box: STLs, color 3MFs, and print notes](print-packs/r6-c0/README.md). The C0 is a bench-fit prototype.
