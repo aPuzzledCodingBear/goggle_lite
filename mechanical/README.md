@@ -57,3 +57,9 @@ The optical assembly must not contact the eye during slipping or impact. Reversi
 ## R6 + C0 print pack
 
 [Right-eye cap clip and control box: STLs, color 3MFs, and print notes](print-packs/r6-c0/README.md). The C0 is a bench-fit prototype.
+
+## R14 / T88 + C16 mechanical diagnostic (2026-12-24)
+
+[Digital engineering evidence, three single-colour slicing results, and limited dry-fit boundary](../tests/test_results/2026-12-24-r14-t88-c16-mechanical-diagnostic.md). This ordinary-PLA screwless redesign is a diagnostic engineering sample, not another wearable print pack or production release.
+
+[中文：数字工程证据、三盘单色切片及无电平桌试装边界](../tests/test_results/2026-12-24-r14-t88-c16-mechanical-diagnostic.md)。本轮普通PLA免螺丝重设计仅为工程试样，不是新的佩戴放行打印包或成品发布。
