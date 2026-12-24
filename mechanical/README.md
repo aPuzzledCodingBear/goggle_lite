@@ -63,3 +63,9 @@ The optical assembly must not contact the eye during slipping or impact. Reversi
 [Digital engineering evidence, three single-colour slicing results, and limited dry-fit boundary](../tests/test_results/2026-12-24-r14-t88-c16-mechanical-diagnostic.md). This ordinary-PLA screwless redesign is a diagnostic engineering sample, not another wearable print pack or production release.
 
 [中文：数字工程证据、三盘单色切片及无电平桌试装边界](../tests/test_results/2026-12-24-r14-t88-c16-mechanical-diagnostic.md)。本轮普通PLA免螺丝重设计仅为工程试样，不是新的佩戴放行打印包或成品发布。
+
+## R14 / T113 + C17.3C engineering diagnostic (2026-12-24)
+
+[Combined-tolerance, load-path and lock-state counterexamples, revised CAD screening, and five single-colour slicing results](../tests/test_results/2026-12-24-r14-t113-c173c-engineering-diagnostic.md). This supersedes the earlier diagnostic geometry for evaluation purposes only; it is not a physical, powered, or wearable release.
+
+[中文：组合公差、连续承力截面、真实闭锁状态反例及五盘切片证据](../tests/test_results/2026-12-24-r14-t113-c173c-engineering-diagnostic.md)。仅数字工程验证，不代表实物、通电或佩戴放行。
